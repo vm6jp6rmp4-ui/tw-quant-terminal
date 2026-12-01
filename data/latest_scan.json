@@ -55,15 +55,15 @@
   "funnel": [
     [
       "有完整日K資料",
-      1961
+      1988
     ],
     [
       "MACD 第一根紅柱",
-      370
+      375
     ],
     [
       "DIF > 0",
-      15
+      16
     ],
     [
       "KD 黃金交叉（最近 1 天內）",
@@ -86,7 +86,7 @@
       1
     ]
   ],
-  "scanned": 1989,
+  "scanned": 1990,
   "download_failed": 0,
   "notes": [
     "券商分點條件未套用：FinMind 分點資料需要贊助會員（Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor）"
@@ -101,7 +101,7 @@
       "quote_time": null,
       "day_high": 33.95,
       "day_low": 33.95,
-      "volume_lots": 223,
+      "volume_lots": 216,
       "dif": 1.028,
       "macd": 0.904,
       "osc": 0.124,
@@ -152,8 +152,8 @@
     }
   ],
   "foreign_unknown": [],
-  "elapsed_sec": 63.8,
-  "generated_at_tw": "2026-12-01 05:37:54",
-  "slot_id": "20261201_0537",
-  "slot_label": "05:37 收盤定稿"
+  "elapsed_sec": 93.7,
+  "generated_at_tw": "2026-12-02 01:06:14",
+  "slot_id": "20261202_0106",
+  "slot_label": "01:06 收盤定稿"
 }

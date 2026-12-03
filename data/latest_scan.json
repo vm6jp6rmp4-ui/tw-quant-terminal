@@ -59,7 +59,7 @@
     ],
     [
       "MACD 第一根紅柱",
-      179
+      178
     ],
     [
       "DIF > 0",
@@ -152,8 +152,8 @@
     }
   ],
   "foreign_unknown": [],
-  "elapsed_sec": 51.0,
-  "generated_at_tw": "2026-12-03 06:28:55",
-  "slot_id": "20261203_0628",
-  "slot_label": "06:28 收盤定稿"
+  "elapsed_sec": 52.0,
+  "generated_at_tw": "2026-12-03 13:31:20",
+  "slot_id": "20261203_1331",
+  "slot_label": "13:31 收盤定稿"
 }

@@ -1,9 +1,7 @@
-Run at 2026-12-04 09:49:01 (Asia/Taipei)
-[run_hourly] 執行選股腳本: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py --json --intraday --kd-within 1 --days 2
+Run at 2026-12-04 14:17:34 (Asia/Taipei)
+[run_hourly] 執行選股腳本: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py --json --kd-within 1 --days 2
 股票清單：1989 檔（上市＋上櫃普通股），最新收盤日 2026-12-03
-下載即時報價（Yahoo 股市台灣版）…
-  即時報價：1749/1989 檔
-下載日K並計算指標（資料日期 2026-12-04）…
+下載日K並計算指標（資料日期 2026-12-03）…
   200/1989
   400/1989
   600/1989
@@ -14,4 +12,5 @@ Run at 2026-12-04 09:49:01 (Asia/Taipei)
   1600/1989
   1800/1989
 
-[run_hourly] 完成！已更新 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/latest_scan.json 與 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/history/scan_20261204_0949.json (符合: 0 檔)
+[run_hourly] 查詢候選股基本面資料 (1 檔)...
+[run_hourly] 完成！已更新 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/latest_scan.json 與 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/history/scan_20261204_1417.json (符合: 1 檔)

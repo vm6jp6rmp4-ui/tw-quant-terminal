@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-12-04",
+  "intraday": true,
+  "foreign_dates": [
+    "2026-12-02",
+    "2026-12-03"
+  ],
+  "broker_dates": [],
+  "conc_dates": [],
+  "params": {
+    "fast": 12,
+    "slow": 26,
+    "signal": 9,
+    "kd_len": 26,
+    "k_smooth": 3,
+    "d_smooth": 3,
+    "kd_within": 1,
+    "bb_len": 50,
+    "days": 2,
+    "min_lots": 0,
+    "workers": 8,
+    "broker_days": 0,
+    "conc_days": 0,
+    "conc_min": 5,
+    "conc_short_days": 5,
+    "conc_short_min": 10,
+    "json": true,
+    "intraday": true
+  },
+  "funnel": [
+    [
+      "有完整日K資料",
+      1747
+    ],
+    [
+      "MACD 第一根紅柱",
+      106
+    ],
+    [
+      "DIF > 0",
+      10
+    ],
+    [
+      "KD 黃金交叉（最近 1 天內）",
+      0
+    ],
+    [
+      "現價在布林中線（50MA）之上",
+      0
+    ],
+    [
+      "外資連續 2 天買超",
+      0
+    ]
+  ],
+  "scanned": 1989,
+  "download_failed": 0,
+  "notes": [
+    "盤中模式：技術指標用 09:49 左右的成交價當今天的K棒計算（Yahoo 股市即時報價（1749/1989 檔；其餘用延遲約 20 分鐘的報價）），收盤前結果仍可能改變",
+    "外資買賣超當天收盤後才公布，盤中改看到前一交易日 2026-12-03 為止的連續買超"
+  ],
+  "matches": [],
+  "foreign_unknown": [],
+  "elapsed_sec": 136.9,
+  "generated_at_tw": "2026-12-04 09:49:01",
+  "slot_id": "20261204_0949",
+  "slot_label": "09:49 盤中快篩"
+}

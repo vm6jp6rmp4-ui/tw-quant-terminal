@@ -1,0 +1,217 @@
+{
+  "as_of": "2026-12-10",
+  "intraday": false,
+  "foreign_dates": [
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "broker_dates": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "conc_dates": [
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "params": {
+    "fast": 12,
+    "slow": 26,
+    "signal": 9,
+    "kd_len": 26,
+    "k_smooth": 3,
+    "d_smooth": 3,
+    "kd_within": 1,
+    "bb_len": 50,
+    "days": 2,
+    "min_lots": 0,
+    "workers": 8,
+    "broker_days": 3,
+    "conc_days": 20,
+    "conc_min": 5,
+    "conc_short_days": 5,
+    "conc_short_min": 10,
+    "json": true,
+    "intraday": false
+  },
+  "funnel": [
+    [
+      "有完整日K資料",
+      1985
+    ],
+    [
+      "MACD 第一根紅柱",
+      76
+    ],
+    [
+      "DIF > 0",
+      3
+    ],
+    [
+      "KD 黃金交叉（最近 1 天內）",
+      2
+    ],
+    [
+      "收盤在布林中線（50MA）之上",
+      2
+    ],
+    [
+      "外資連續 2 天買超",
+      2
+    ],
+    [
+      "券商分點：近 3 日買超家數 < 賣超家數（未套用：無權限）",
+      2
+    ],
+    [
+      "籌碼集中度：近 20 日 ≥ 5%，近 5 日 > 10%（未套用：無權限）",
+      2
+    ]
+  ],
+  "scanned": 1987,
+  "download_failed": 0,
+  "notes": [
+    "券商分點條件未套用：FinMind 分點資料需要贊助會員（Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor）"
+  ],
+  "matches": [
+    {
+      "code": "4105",
+      "name": "東洋",
+      "market": "上櫃",
+      "yahoo": "4105.TWO",
+      "close": 84.8,
+      "quote_time": null,
+      "day_high": 84.9,
+      "day_low": 80.9,
+      "volume_lots": 3218,
+      "dif": 0.213,
+      "macd": 0.055,
+      "osc": 0.158,
+      "k": 65.51,
+      "d": 55.01,
+      "bb_mid": 80.77,
+      "macd_first_red": true,
+      "dif_pos": true,
+      "kd_cross": true,
+      "above_mid": true,
+      "foreign_lots": [
+        74,
+        592
+      ],
+      "fundamentals": {
+        "revenue": [
+          {
+            "month": "2026/11",
+            "revenue_k": 544490,
+            "yoy_pct": 11.7
+          },
+          {
+            "month": "2026/10",
+            "revenue_k": 727764,
+            "yoy_pct": 36.5
+          },
+          {
+            "month": "2026/09",
+            "revenue_k": 911422,
+            "yoy_pct": 3.6
+          }
+        ],
+        "eps": [
+          {
+            "quarter": "2026Q3",
+            "eps": 2.04
+          },
+          {
+            "quarter": "2026Q2",
+            "eps": 1.63
+          },
+          {
+            "quarter": "2026Q1",
+            "eps": 1.78
+          }
+        ]
+      }
+    },
+    {
+      "code": "4561",
+      "name": "健椿",
+      "market": "上櫃",
+      "yahoo": "4561.TWO",
+      "close": 43.15,
+      "quote_time": null,
+      "day_high": 43.15,
+      "day_low": 39.95,
+      "volume_lots": 673,
+      "dif": 0.125,
+      "macd": 0.044,
+      "osc": 0.081,
+      "k": 62.07,
+      "d": 60.65,
+      "bb_mid": 41.12,
+      "macd_first_red": true,
+      "dif_pos": true,
+      "kd_cross": true,
+      "above_mid": true,
+      "foreign_lots": [
+        31,
+        175
+      ],
+      "fundamentals": {
+        "revenue": [
+          {
+            "month": "2026/11",
+            "revenue_k": 114072,
+            "yoy_pct": 45.7
+          },
+          {
+            "month": "2026/10",
+            "revenue_k": 134757,
+            "yoy_pct": 68.0
+          },
+          {
+            "month": "2026/09",
+            "revenue_k": 111883,
+            "yoy_pct": 79.8
+          }
+        ],
+        "eps": [
+          {
+            "quarter": "2026Q3",
+            "eps": 0.97
+          },
+          {
+            "quarter": "2026Q2",
+            "eps": 0.84
+          },
+          {
+            "quarter": "2026Q1",
+            "eps": 0.25
+          }
+        ]
+      }
+    }
+  ],
+  "foreign_unknown": [],
+  "elapsed_sec": 38.5,
+  "generated_at_tw": "2026-12-12 00:09:18",
+  "slot_id": "20261212_0009",
+  "slot_label": "00:09 收盤定稿"
+}

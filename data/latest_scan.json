@@ -1,17 +1,16 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "intraday": false,
   "foreign_dates": [
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "broker_dates": [
-    "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "conc_dates": [
-    "2026-11-18",
     "2026-11-19",
     "2026-11-20",
     "2026-11-23",
@@ -30,7 +29,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "params": {
     "fast": 12,
@@ -59,101 +59,40 @@
     ],
     [
       "MACD 第一根紅柱",
-      14
+      26
     ],
     [
       "DIF > 0",
-      3
+      4
     ],
     [
       "KD 黃金交叉（最近 1 天內）",
-      2
+      1
     ],
     [
       "收盤在布林中線（50MA）之上",
-      2
+      1
     ],
     [
       "外資連續 2 天買超",
-      1
+      0
     ],
     [
-      "券商分點：近 3 日買超家數 < 賣超家數（未套用：無權限）",
-      1
+      "券商分點：近 3 日買超家數 < 賣超家數",
+      0
     ],
     [
-      "籌碼集中度：近 20 日 ≥ 5%，近 5 日 > 10%（未套用：無權限）",
-      1
+      "籌碼集中度：近 20 日 ≥ 5%，近 5 日 > 10%",
+      0
     ]
   ],
   "scanned": 1988,
   "download_failed": 0,
-  "notes": [
-    "券商分點條件未套用：FinMind 分點資料需要贊助會員（Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor）"
-  ],
-  "matches": [
-    {
-      "code": "5212",
-      "name": "凌網",
-      "market": "上櫃",
-      "yahoo": "5212.TWO",
-      "close": 56.2,
-      "quote_time": null,
-      "day_high": 56.2,
-      "day_low": 52.6,
-      "volume_lots": 974,
-      "dif": 0.537,
-      "macd": 0.26,
-      "osc": 0.277,
-      "k": 36.5,
-      "d": 28.65,
-      "bb_mid": 49.19,
-      "macd_first_red": true,
-      "dif_pos": true,
-      "kd_cross": true,
-      "above_mid": true,
-      "foreign_lots": [
-        85,
-        79
-      ],
-      "fundamentals": {
-        "revenue": [
-          {
-            "month": "2026/11",
-            "revenue_k": 132179,
-            "yoy_pct": -3.0
-          },
-          {
-            "month": "2026/10",
-            "revenue_k": 133695,
-            "yoy_pct": 16.4
-          },
-          {
-            "month": "2026/09",
-            "revenue_k": 108483,
-            "yoy_pct": -23.1
-          }
-        ],
-        "eps": [
-          {
-            "quarter": "2026Q3",
-            "eps": 1.04
-          },
-          {
-            "quarter": "2026Q2",
-            "eps": 1.1
-          },
-          {
-            "quarter": "2026Q1",
-            "eps": 0.54
-          }
-        ]
-      }
-    }
-  ],
+  "notes": [],
+  "matches": [],
   "foreign_unknown": [],
-  "elapsed_sec": 89.0,
-  "generated_at_tw": "2026-12-17 03:04:54",
-  "slot_id": "20261217_0304",
-  "slot_label": "03:04 收盤定稿"
+  "elapsed_sec": 131.1,
+  "generated_at_tw": "2026-12-17 14:55:57",
+  "slot_id": "20261217_1455",
+  "slot_label": "14:55 收盤定稿"
 }

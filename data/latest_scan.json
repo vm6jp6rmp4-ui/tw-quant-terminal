@@ -55,7 +55,7 @@
   "funnel": [
     [
       "有完整日K資料",
-      1989
+      1988
     ],
     [
       "MACD 第一根紅柱",
@@ -210,8 +210,8 @@
     }
   ],
   "foreign_unknown": [],
-  "elapsed_sec": 49.8,
-  "generated_at_tw": "2026-12-18 19:34:16",
-  "slot_id": "20261218_1934",
-  "slot_label": "19:34 收盤定稿"
+  "elapsed_sec": 103.7,
+  "generated_at_tw": "2026-12-18 23:15:01",
+  "slot_id": "20261218_2315",
+  "slot_label": "23:15 收盤定稿"
 }

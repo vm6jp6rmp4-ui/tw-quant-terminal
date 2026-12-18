@@ -55,7 +55,7 @@
   "funnel": [
     [
       "有完整日K資料",
-      1986
+      1989
     ],
     [
       "MACD 第一根紅柱",
@@ -86,7 +86,7 @@
       2
     ]
   ],
-  "scanned": 1988,
+  "scanned": 1991,
   "download_failed": 0,
   "notes": [
     "券商分點條件未套用：FinMind 分點資料需要贊助會員（Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor）"
@@ -210,8 +210,8 @@
     }
   ],
   "foreign_unknown": [],
-  "elapsed_sec": 45.5,
-  "generated_at_tw": "2026-12-18 14:19:43",
-  "slot_id": "20261218_1419",
-  "slot_label": "14:19 收盤定稿"
+  "elapsed_sec": 49.8,
+  "generated_at_tw": "2026-12-18 19:34:16",
+  "slot_id": "20261218_1934",
+  "slot_label": "19:34 收盤定稿"
 }

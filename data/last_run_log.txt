@@ -1,16 +1,16 @@
-Run at 2026-12-18 14:19:43 (Asia/Taipei)
+Run at 2026-12-18 19:34:16 (Asia/Taipei)
 [run_hourly] 執行選股腳本: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py --json --kd-within 1 --days 2
-股票清單：1988 檔（上市＋上櫃普通股），最新收盤日 2026-12-17
+股票清單：1991 檔（上市＋上櫃普通股），最新收盤日 2026-12-17
 下載日K並計算指標（資料日期 2026-12-17）…
-  200/1988
-  400/1988
-  600/1988
-  800/1988
-  1000/1988
-  1200/1988
-  1400/1988
-  1600/1988
-  1800/1988
+  200/1991
+  400/1991
+  600/1991
+  800/1991
+  1000/1991
+  1200/1991
+  1400/1991
+  1600/1991
+  1800/1991
 
 [run_hourly] 查詢候選股基本面資料 (2 檔)...
-[run_hourly] 完成！已更新 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/latest_scan.json 與 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/history/scan_20261218_1419.json (符合: 2 檔)
+[run_hourly] 完成！已更新 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/latest_scan.json 與 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/history/scan_20261218_1934.json (符合: 2 檔)

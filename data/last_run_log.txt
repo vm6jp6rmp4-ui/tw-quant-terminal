@@ -1,16 +1,24 @@
-Run at 2026-12-18 23:15:01 (Asia/Taipei)
+Run at 2026-12-21 14:58:44 (Asia/Taipei)
 [run_hourly] 執行選股腳本: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python /home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py --json --kd-within 1 --days 2
-股票清單：1991 檔（上市＋上櫃普通股），最新收盤日 2026-12-17
-下載日K並計算指標（資料日期 2026-12-17）…
-  200/1991
-  400/1991
-  600/1991
-  800/1991
-  1000/1991
-  1200/1991
-  1400/1991
-  1600/1991
-  1800/1991
+Traceback (most recent call last):
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py", line 673, in <module>
+    main()
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py", line 448, in main
+    stocks, list_date = load_universe(a.min_lots)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py", line 130, in load_universe
+    tpex = get_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes", timeout=90)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/screen.py", line 60, in get_json
+    raise RuntimeError(f"讀取失敗 {url}: {last}")
+RuntimeError: 讀取失敗 https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 
-[run_hourly] 查詢候選股基本面資料 (2 檔)...
-[run_hourly] 完成！已更新 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/latest_scan.json 與 /home/runner/work/tw-quant-terminal/tw-quant-terminal/data/history/scan_20261218_2315.json (符合: 2 檔)
+Traceback (most recent call last):
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/run_hourly.py", line 142, in <module>
+    main()
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/run_hourly.py", line 93, in main
+    result = run_screener(intraday=intraday, extra_args=unknown)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tw-quant-terminal/tw-quant-terminal/scripts/run_hourly.py", line 51, in run_screener
+    raise RuntimeError(f"screen.py 執行失敗 (exit={proc.returncode})")
+RuntimeError: screen.py 執行失敗 (exit=1)

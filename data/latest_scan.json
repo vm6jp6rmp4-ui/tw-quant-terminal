@@ -1,17 +1,16 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "intraday": false,
   "foreign_dates": [
-    "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "broker_dates": [
-    "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "conc_dates": [
-    "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
@@ -30,7 +29,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "params": {
     "fast": 12,
@@ -55,221 +55,44 @@
   "funnel": [
     [
       "有完整日K資料",
-      1992
+      1990
     ],
     [
       "MACD 第一根紅柱",
-      154
+      144
     ],
     [
       "DIF > 0",
-      7
+      10
     ],
     [
       "KD 黃金交叉（最近 1 天內）",
-      4
+      2
     ],
     [
       "收盤在布林中線（50MA）之上",
-      4
+      2
     ],
     [
       "外資連續 2 天買超",
-      3
+      0
     ],
     [
-      "券商分點：近 3 日買超家數 < 賣超家數（未套用：無權限）",
-      3
+      "券商分點：近 3 日買超家數 < 賣超家數",
+      0
     ],
     [
-      "籌碼集中度：近 20 日 ≥ 5%，近 5 日 > 10%（未套用：無權限）",
-      3
+      "籌碼集中度：近 20 日 ≥ 5%，近 5 日 > 10%",
+      0
     ]
   ],
   "scanned": 1995,
   "download_failed": 0,
-  "notes": [
-    "券商分點條件未套用：FinMind 分點資料需要贊助會員（Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor）"
-  ],
-  "matches": [
-    {
-      "code": "2480",
-      "name": "敦陽科",
-      "market": "上市",
-      "yahoo": "2480.TW",
-      "close": 196.0,
-      "quote_time": null,
-      "day_high": 204.0,
-      "day_low": 190.5,
-      "volume_lots": 2092,
-      "dif": 3.181,
-      "macd": 2.972,
-      "osc": 0.209,
-      "k": 54.93,
-      "d": 53.7,
-      "bb_mid": 182.81,
-      "macd_first_red": true,
-      "dif_pos": true,
-      "kd_cross": true,
-      "above_mid": true,
-      "foreign_lots": [
-        331,
-        251
-      ],
-      "fundamentals": {
-        "revenue": [
-          {
-            "month": "2026/11",
-            "revenue_k": 868481,
-            "yoy_pct": 41.5
-          },
-          {
-            "month": "2026/10",
-            "revenue_k": 1192539,
-            "yoy_pct": 69.8
-          },
-          {
-            "month": "2026/09",
-            "revenue_k": 976591,
-            "yoy_pct": 50.5
-          }
-        ],
-        "eps": [
-          {
-            "quarter": "2026Q3",
-            "eps": 2.28
-          },
-          {
-            "quarter": "2026Q2",
-            "eps": 2.28
-          },
-          {
-            "quarter": "2026Q1",
-            "eps": 2.63
-          }
-        ]
-      }
-    },
-    {
-      "code": "4153",
-      "name": "鈺緯",
-      "market": "上櫃",
-      "yahoo": "4153.TWO",
-      "close": 32.5,
-      "quote_time": null,
-      "day_high": 32.95,
-      "day_low": 31.85,
-      "volume_lots": 8,
-      "dif": 0.264,
-      "macd": 0.249,
-      "osc": 0.015,
-      "k": 63.94,
-      "d": 63.88,
-      "bb_mid": 31.22,
-      "macd_first_red": true,
-      "dif_pos": true,
-      "kd_cross": true,
-      "above_mid": true,
-      "foreign_lots": [
-        4,
-        2
-      ],
-      "fundamentals": {
-        "revenue": [
-          {
-            "month": "2026/11",
-            "revenue_k": 102554,
-            "yoy_pct": 42.0
-          },
-          {
-            "month": "2026/10",
-            "revenue_k": 85710,
-            "yoy_pct": 41.7
-          },
-          {
-            "month": "2026/09",
-            "revenue_k": 85672,
-            "yoy_pct": 38.2
-          }
-        ],
-        "eps": [
-          {
-            "quarter": "2026Q3",
-            "eps": 0.5
-          },
-          {
-            "quarter": "2026Q2",
-            "eps": 0.53
-          },
-          {
-            "quarter": "2026Q1",
-            "eps": 0.42
-          }
-        ]
-      }
-    },
-    {
-      "code": "5489",
-      "name": "彩富",
-      "market": "上櫃",
-      "yahoo": "5489.TWO",
-      "close": 41.9,
-      "quote_time": null,
-      "day_high": 42.7,
-      "day_low": 41.05,
-      "volume_lots": 36,
-      "dif": 0.231,
-      "macd": 0.133,
-      "osc": 0.098,
-      "k": 71.71,
-      "d": 68.07,
-      "bb_mid": 40.03,
-      "macd_first_red": true,
-      "dif_pos": true,
-      "kd_cross": true,
-      "above_mid": true,
-      "foreign_lots": [
-        7,
-        3
-      ],
-      "fundamentals": {
-        "revenue": [
-          {
-            "month": "2026/11",
-            "revenue_k": 161339,
-            "yoy_pct": 32.3
-          },
-          {
-            "month": "2026/10",
-            "revenue_k": 167348,
-            "yoy_pct": 15.9
-          },
-          {
-            "month": "2026/09",
-            "revenue_k": 160090,
-            "yoy_pct": 20.9
-          }
-        ],
-        "eps": [
-          {
-            "quarter": "2026Q3",
-            "eps": 0.6
-          },
-          {
-            "quarter": "2026Q2",
-            "eps": 0.45
-          },
-          {
-            "quarter": "2026Q1",
-            "eps": 0.29
-          }
-        ]
-      }
-    }
-  ],
+  "notes": [],
+  "matches": [],
   "foreign_unknown": [],
-  "elapsed_sec": 101.3,
-  "generated_at_tw": "2026-12-22 02:08:12",
-  "slot_id": "20261222_0208",
-  "slot_label": "02:08 收盤定稿"
+  "elapsed_sec": 99.8,
+  "generated_at_tw": "2026-12-22 15:22:09",
+  "slot_id": "20261222_1522",
+  "slot_label": "15:22 收盤定稿"
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at_tw": "2026-12-31 02:26:49",
+  "updated_at_tw": "2026-12-31 15:45:14",
   "runs": [
+    {
+      "slot_id": "20261231_1545",
+      "slot_label": "15:45 收盤定稿",
+      "generated_at_tw": "2026-12-31 15:45:14",
+      "as_of": "2026-12-30",
+      "intraday": false,
+      "scanned": 1999,
+      "match_count": 1,
+      "elapsed_sec": 115.6,
+      "file": "data/history/scan_20261231_1545.json"
+    },
     {
       "slot_id": "20261231_0226",
       "slot_label": "02:26 收盤定稿",
@@ -121,17 +132,6 @@
       "match_count": 0,
       "elapsed_sec": 90.1,
       "file": "data/history/scan_20261224_2352.json"
-    },
-    {
-      "slot_id": "20261224_2045",
-      "slot_label": "20:45 收盤定稿",
-      "generated_at_tw": "2026-12-24 20:45:02",
-      "as_of": "2026-12-23",
-      "intraday": false,
-      "scanned": 1995,
-      "match_count": 0,
-      "elapsed_sec": 171.0,
-      "file": "data/history/scan_20261224_2045.json"
     }
   ]
 }

@@ -1,0 +1,159 @@
+{
+  "as_of": "2026-12-31",
+  "intraday": false,
+  "foreign_dates": [
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "broker_dates": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "conc_dates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "params": {
+    "fast": 12,
+    "slow": 26,
+    "signal": 9,
+    "kd_len": 26,
+    "k_smooth": 3,
+    "d_smooth": 3,
+    "kd_within": 1,
+    "bb_len": 50,
+    "days": 2,
+    "min_lots": 0,
+    "workers": 8,
+    "broker_days": 3,
+    "conc_days": 20,
+    "conc_min": 5,
+    "conc_short_days": 5,
+    "conc_short_min": 10,
+    "json": true,
+    "intraday": false
+  },
+  "funnel": [
+    [
+      "有完整日K資料",
+      1994
+    ],
+    [
+      "MACD 第一根紅柱",
+      40
+    ],
+    [
+      "DIF > 0",
+      14
+    ],
+    [
+      "KD 黃金交叉（最近 1 天內）",
+      5
+    ],
+    [
+      "收盤在布林中線（50MA）之上",
+      5
+    ],
+    [
+      "外資連續 2 天買超",
+      1
+    ],
+    [
+      "券商分點：近 3 日買超家數 < 賣超家數（未套用：無權限）",
+      1
+    ],
+    [
+      "籌碼集中度：近 20 日 ≥ 5%，近 5 日 > 10%（未套用：無權限）",
+      1
+    ]
+  ],
+  "scanned": 1999,
+  "download_failed": 0,
+  "notes": [
+    "券商分點條件未套用：FinMind 分點資料需要贊助會員（Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor）"
+  ],
+  "matches": [
+    {
+      "code": "6023",
+      "name": "元大期",
+      "market": "上櫃",
+      "yahoo": "6023.TWO",
+      "close": 84.9,
+      "quote_time": null,
+      "day_high": 84.9,
+      "day_low": 84.0,
+      "volume_lots": 267,
+      "dif": 0.714,
+      "macd": 0.712,
+      "osc": 0.002,
+      "k": 89.89,
+      "d": 89.46,
+      "bb_mid": 82.02,
+      "macd_first_red": true,
+      "dif_pos": true,
+      "kd_cross": true,
+      "above_mid": true,
+      "foreign_lots": [
+        1,
+        26
+      ],
+      "fundamentals": {
+        "revenue": [
+          {
+            "month": "2026/11",
+            "revenue_k": 569919,
+            "yoy_pct": 61.2
+          },
+          {
+            "month": "2026/10",
+            "revenue_k": 345407,
+            "yoy_pct": 2.0
+          },
+          {
+            "month": "2026/09",
+            "revenue_k": 313160,
+            "yoy_pct": -6.9
+          }
+        ],
+        "eps": [
+          {
+            "quarter": "2026Q3",
+            "eps": 2.74
+          },
+          {
+            "quarter": "2026Q2",
+            "eps": 2.29
+          },
+          {
+            "quarter": "2026Q1",
+            "eps": 2.19
+          }
+        ]
+      }
+    }
+  ],
+  "foreign_unknown": [],
+  "elapsed_sec": 119.3,
+  "generated_at_tw": "2027-01-01 21:54:52",
+  "slot_id": "20270101_2154",
+  "slot_label": "21:54 收盤定稿"
+}

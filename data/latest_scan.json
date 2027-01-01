@@ -1,17 +1,16 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "intraday": false,
   "foreign_dates": [
-    "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "broker_dates": [
-    "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "conc_dates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
@@ -30,7 +29,8 @@
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "params": {
     "fast": 12,
@@ -59,19 +59,19 @@
     ],
     [
       "MACD 第一根紅柱",
-      49
+      40
     ],
     [
       "DIF > 0",
-      8
+      14
     ],
     [
       "KD 黃金交叉（最近 1 天內）",
-      2
+      5
     ],
     [
       "收盤在布林中線（50MA）之上",
-      2
+      5
     ],
     [
       "外資連續 2 天買超",
@@ -93,67 +93,67 @@
   ],
   "matches": [
     {
-      "code": "5209",
-      "name": "新鼎",
+      "code": "6023",
+      "name": "元大期",
       "market": "上櫃",
-      "yahoo": "5209.TWO",
-      "close": 212.5,
+      "yahoo": "6023.TWO",
+      "close": 84.9,
       "quote_time": null,
-      "day_high": 214.5,
-      "day_low": 209.0,
-      "volume_lots": 95,
-      "dif": 2.022,
-      "macd": 1.896,
-      "osc": 0.126,
-      "k": 53.14,
-      "d": 51.36,
-      "bb_mid": 203.7,
+      "day_high": 84.9,
+      "day_low": 84.0,
+      "volume_lots": 267,
+      "dif": 0.714,
+      "macd": 0.712,
+      "osc": 0.002,
+      "k": 89.89,
+      "d": 89.46,
+      "bb_mid": 82.02,
       "macd_first_red": true,
       "dif_pos": true,
       "kd_cross": true,
       "above_mid": true,
       "foreign_lots": [
-        11,
-        33
+        1,
+        26
       ],
       "fundamentals": {
         "revenue": [
           {
             "month": "2026/11",
-            "revenue_k": 1065598,
-            "yoy_pct": 119.0
+            "revenue_k": 569919,
+            "yoy_pct": 61.2
           },
           {
             "month": "2026/10",
-            "revenue_k": 1091222,
-            "yoy_pct": 123.2
+            "revenue_k": 345407,
+            "yoy_pct": 2.0
           },
           {
             "month": "2026/09",
-            "revenue_k": 844050,
-            "yoy_pct": 84.0
+            "revenue_k": 313160,
+            "yoy_pct": -6.9
           }
         ],
         "eps": [
           {
             "quarter": "2026Q3",
-            "eps": 6.72
+            "eps": 2.74
           },
           {
             "quarter": "2026Q2",
-            "eps": 5.37
+            "eps": 2.29
           },
           {
             "quarter": "2026Q1",
-            "eps": 3.34
+            "eps": 2.19
           }
         ]
       }
     }
   ],
   "foreign_unknown": [],
-  "elapsed_sec": 67.1,
-  "generated_at_tw": "2027-01-01 00:40:08",
-  "slot_id": "20270101_0040",
-  "slot_label": "00:40 收盤定稿"
+  "elapsed_sec": 91.2,
+  "generated_at_tw": "2027-01-01 15:55:55",
+  "slot_id": "20270101_1555",
+  "slot_label": "15:55 收盤定稿"
 }
